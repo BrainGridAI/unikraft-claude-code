@@ -1,0 +1,10 @@
+spec: v0.6
+
+runtime: base-compat:latest
+
+rootfs: ./Dockerfile
+
+cmd: ["/usr/local/bin/node", "/app/server.js"]
+
+labels:
+  cloud.unikraft.v1.instances/scale_to_zero.policy: "off"
